@@ -1,0 +1,15 @@
+Endpoint : cloud5-dev-db.caza7wzroy6h.us-east-1.rds.amazonaws.com
+
+$ getent hosts cloud5-dev-db.caza7wzroy6h.us-east-1.rds.amazonaws.com  (adresse privee attendue)
+10.20.21.150    cloud5-dev-db.caza7wzroy6h.us-east-1.rds.amazonaws.com
+
+$ timeout 8 bash -c '</dev/tcp/cloud5-dev-db.caza7wzroy6h.us-east-1.rds.amazonaws.com/3306'  (depuis Internet)
+ECHEC : connexion refusee/expiree -> base inaccessible depuis Internet
+
+------------------------------------------------------------------------
+|                          DescribeDBInstances                         |
++---------+----------+---------+------------+--------------------------+
+| Chiffre | MultiAZ  | Public  |  Statut    |       SubnetGroup        |
++---------+----------+---------+------------+--------------------------+
+|  True   |  False   |  False  |  available |  cloud5-dev-db-subnets   |
++---------+----------+---------+------------+--------------------------+

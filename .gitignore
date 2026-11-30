@@ -1,0 +1,32 @@
+# Terraform
+**/.terraform/*
+.terraform.lock.hcl.bak
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+tfplan
+plan.txt
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variables locales éventuelles contenant des valeurs personnelles
+*.auto.tfvars
+secrets.tfvars
+
+# Identifiants / poste
+.aws/
+*.pem
+*.key
+.env
+.DS_Store
+Thumbs.db
+
+# Artefacts locaux des scripts
+docs/tests/raw/
+scripts/.run-state.json

@@ -1,0 +1,15 @@
+$ aws autoscaling set-desired-capacity --desired-capacity 3
+---------------------------
+|DescribeAutoScalingGroups|
++---------+-------+-------+
+| Desired |  Max  |  Min  |
++---------+-------+-------+
+|  3      |  4    |  2    |
++---------+-------+-------+
+---------------------------------------------------------------
+|                  DescribeAutoScalingGroups                  |
++----------------------+-------------+------------+-----------+
+|  i-00211f361c624ede2 |  us-east-1a |  InService |  Healthy  |
+|  i-044ce4077135384d2 |  us-east-1b |  InService |  Healthy  |
+|  i-0f8ffe5dcc7cb688b |  us-east-1b |  InService |  Healthy  |
++----------------------+-------------+------------+-----------+

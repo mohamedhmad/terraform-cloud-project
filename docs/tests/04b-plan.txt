@@ -1,0 +1,369 @@
+module.storage.data.aws_caller_identity.current: Reading...
+module.security.data.aws_iam_policy_document.ec2_assume: Reading...
+module.network.aws_vpc.this: Refreshing state... [id=vpc-0df5ae352881585a8]
+data.aws_availability_zones.available: Reading...
+module.database.aws_db_parameter_group.this: Refreshing state... [id=cloud5-dev-mysql8]
+module.security.data.aws_iam_policy_document.ec2_assume: Read complete after 0s [id=2851119427]
+module.storage.data.aws_caller_identity.current: Read complete after 0s [id=862624353682]
+module.storage.terraform_data.app_bucket[0]: Refreshing state... [id=cc054e41-7ff0-bb6d-1455-ee65b52adb65]
+module.security.data.aws_iam_policy_document.s3_logs: Reading...
+module.storage.aws_s3_bucket_public_access_block.app: Refreshing state... [id=cloud5-dev-assets-862624353682]
+module.storage.aws_s3_bucket_server_side_encryption_configuration.app: Refreshing state... [id=cloud5-dev-assets-862624353682]
+module.storage.aws_s3_bucket_ownership_controls.app: Refreshing state... [id=cloud5-dev-assets-862624353682]
+module.storage.data.aws_iam_policy_document.tls_only: Reading...
+module.storage.aws_s3_bucket_versioning.app: Refreshing state... [id=cloud5-dev-assets-862624353682]
+module.storage.data.aws_iam_policy_document.tls_only: Read complete after 0s [id=2105036763]
+module.security.data.aws_iam_policy_document.s3_logs: Read complete after 0s [id=2667512711]
+module.storage.aws_s3_bucket_policy.app: Refreshing state... [id=cloud5-dev-assets-862624353682]
+data.aws_availability_zones.available: Read complete after 0s [id=us-east-1]
+module.network.aws_eip.nat["0"]: Refreshing state... [id=eipalloc-091dbdbdf70c7f6ec]
+module.network.aws_subnet.public["0"]: Refreshing state... [id=subnet-0c4fb1afe356500ad]
+module.network.aws_route_table.public: Refreshing state... [id=rtb-0e085f06456dea872]
+module.network.aws_internet_gateway.this: Refreshing state... [id=igw-004c61ceb873c6735]
+module.network.aws_subnet.public["1"]: Refreshing state... [id=subnet-09928d3a2de78a2d6]
+module.network.aws_subnet.app["0"]: Refreshing state... [id=subnet-043046f572edc38cc]
+module.network.aws_route_table.db: Refreshing state... [id=rtb-02f467f31470c9deb]
+module.network.aws_route_table.app["1"]: Refreshing state... [id=rtb-0586b18023b31bf79]
+module.network.aws_subnet.db["0"]: Refreshing state... [id=subnet-096e9b0f25df77607]
+module.network.aws_subnet.db["1"]: Refreshing state... [id=subnet-06aaabef08ec67f47]
+module.network.aws_subnet.app["1"]: Refreshing state... [id=subnet-0a3dd823d01bc0de0]
+module.network.aws_route_table.app["0"]: Refreshing state... [id=rtb-094c4c741d346651c]
+module.security.aws_security_group.alb: Refreshing state... [id=sg-048fc5fd40dc57380]
+module.security.aws_security_group.db: Refreshing state... [id=sg-0272658e775b50822]
+module.load_balancer.aws_lb_target_group.app: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:862624353682:targetgroup/cloud5-dev-tg-app/2b68769294f8a102]
+module.network.aws_route.public_internet: Refreshing state... [id=r-rtb-0e085f06456dea8721080289494]
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Refreshing state... [id=cloud5-dev-assets-862624353682]
+module.network.aws_vpc_endpoint.s3: Refreshing state... [id=vpce-0a0593ee7f5f03011]
+module.network.aws_route_table_association.db["0"]: Refreshing state... [id=rtbassoc-0a66593d40339635e]
+module.network.aws_route_table_association.db["1"]: Refreshing state... [id=rtbassoc-0f0aa39dc373ae30c]
+module.network.aws_route_table_association.public["0"]: Refreshing state... [id=rtbassoc-001dc6e1e067f4e6b]
+module.network.aws_nat_gateway.this["0"]: Refreshing state... [id=nat-054fde4776931662f]
+module.network.aws_route_table_association.public["1"]: Refreshing state... [id=rtbassoc-0d0c4fa4810e924b4]
+module.database.aws_db_subnet_group.this: Refreshing state... [id=cloud5-dev-db-subnets]
+module.security.aws_vpc_security_group_ingress_rule.alb_http["0.0.0.0/0"]: Refreshing state... [id=sgr-0c2e594219e24d0f0]
+module.security.aws_vpc_security_group_ingress_rule.alb_https["0.0.0.0/0"]: Refreshing state... [id=sgr-0306b77f28a54a98a]
+module.network.aws_route_table_association.app["0"]: Refreshing state... [id=rtbassoc-037d5ba51e00ad574]
+module.network.aws_route_table_association.app["1"]: Refreshing state... [id=rtbassoc-0e554ffebd4bbc820]
+module.network.aws_route.app_nat["1"]: Refreshing state... [id=r-rtb-0586b18023b31bf791080289494]
+module.network.aws_route.app_nat["0"]: Refreshing state... [id=r-rtb-094c4c741d346651c1080289494]
+module.load_balancer.aws_lb.this: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:862624353682:loadbalancer/app/cloud5-dev-alb/31004d4f769f67be]
+module.database.aws_db_instance.this: Refreshing state... [id=db-WV3B572QMAMPSQZD23NWVL7ZLE]
+module.load_balancer.aws_lb_listener.http: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:862624353682:listener/app/cloud5-dev-alb/31004d4f769f67be/bdc7a24405a816f3]
+module.compute.data.aws_ssm_parameter.al2023: Reading...
+module.compute.data.aws_ssm_parameter.al2023: Read complete after 0s [id=/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # module.compute.aws_autoscaling_group.app will be created
+  + resource "aws_autoscaling_group" "app" {
+      + arn                              = (known after apply)
+      + availability_zones               = (known after apply)
+      + default_cooldown                 = (known after apply)
+      + desired_capacity                 = 2
+      + force_delete                     = false
+      + force_delete_warm_pool           = false
+      + health_check_grace_period        = 120
+      + health_check_type                = "ELB"
+      + id                               = (known after apply)
+      + ignore_failed_scaling_activities = false
+      + load_balancers                   = (known after apply)
+      + max_size                         = 4
+      + metrics_granularity              = "1Minute"
+      + min_size                         = 2
+      + name                             = "cloud5-dev-asg"
+      + name_prefix                      = (known after apply)
+      + predicted_capacity               = (known after apply)
+      + protect_from_scale_in            = false
+      + service_linked_role_arn          = (known after apply)
+      + target_group_arns                = [
+          + "arn:aws:elasticloadbalancing:us-east-1:862624353682:targetgroup/cloud5-dev-tg-app/2b68769294f8a102",
+        ]
+      + vpc_zone_identifier              = [
+          + "subnet-043046f572edc38cc",
+          + "subnet-0a3dd823d01bc0de0",
+        ]
+      + wait_for_capacity_timeout        = "10m"
+      + warm_pool_size                   = (known after apply)
+
+      + availability_zone_distribution (known after apply)
+
+      + capacity_reservation_specification (known after apply)
+
+      + instance_refresh {
+          + strategy = "Rolling"
+
+          + preferences {
+              + max_healthy_percentage       = 100
+              + min_healthy_percentage       = 50
+              + scale_in_protected_instances = "Ignore"
+              + skip_matching                = false
+              + standby_instances            = "Ignore"
+            }
+        }
+
+      + launch_template {
+          + id      = (known after apply)
+          + name    = (known after apply)
+          + version = (known after apply)
+        }
+
+      + mixed_instances_policy (known after apply)
+
+      + tag {
+          + key                 = "Environment"
+          + propagate_at_launch = true
+          + value               = "dev"
+        }
+      + tag {
+          + key                 = "ManagedBy"
+          + propagate_at_launch = true
+          + value               = "Terraform"
+        }
+      + tag {
+          + key                 = "Name"
+          + propagate_at_launch = true
+          + value               = "cloud5-dev-app"
+        }
+      + tag {
+          + key                 = "Owner"
+          + propagate_at_launch = true
+          + value               = "mohamed"
+        }
+      + tag {
+          + key                 = "Project"
+          + propagate_at_launch = true
+          + value               = "cloud5"
+        }
+
+      + traffic_source (known after apply)
+    }
+
+  # module.compute.aws_autoscaling_policy.cpu will be created
+  + resource "aws_autoscaling_policy" "cpu" {
+      + arn                     = (known after apply)
+      + autoscaling_group_name  = "cloud5-dev-asg"
+      + enabled                 = true
+      + id                      = (known after apply)
+      + metric_aggregation_type = (known after apply)
+      + name                    = "cloud5-dev-cpu-target"
+      + policy_type             = "TargetTrackingScaling"
+
+      + target_tracking_configuration {
+          + disable_scale_in = false
+          + target_value     = 60
+
+          + predefined_metric_specification {
+              + predefined_metric_type = "ASGAverageCPUUtilization"
+            }
+        }
+    }
+
+  # module.compute.aws_launch_template.app will be created
+  + resource "aws_launch_template" "app" {
+      + arn                    = (known after apply)
+      + default_version        = (known after apply)
+      + id                     = (known after apply)
+      + image_id               = "ami-000d209a4fc9822c4"
+      + instance_type          = "t3.micro"
+      + latest_version         = (known after apply)
+      + name                   = (known after apply)
+      + name_prefix            = "cloud5-dev-lt-"
+      + tags_all               = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + user_data              = "IyEvYmluL2Jhc2gKIyBBcHBsaWNhdGlvbiBkZSBkw6ltb25zdHJhdGlvbiA6IG5naW54IGFmZmljaGFudCBsJ2lkZW50aXTDqSBkZSBsJ2luc3RhbmNlCmRuZiBpbnN0YWxsIC15IG5naW54CgpUT0tFTj0kKGN1cmwgLXMgLVggUFVUICJodHRwOi8vMTY5LjI1NC4xNjkuMjU0L2xhdGVzdC9hcGkvdG9rZW4iIC1IICJYLWF3cy1lYzItbWV0YWRhdGEtdG9rZW4tdHRsLXNlY29uZHM6IDMwMCIpCklJRD0kKGN1cmwgLXMgLUggIlgtYXdzLWVjMi1tZXRhZGF0YS10b2tlbjogJFRPS0VOIiBodHRwOi8vMTY5LjI1NC4xNjkuMjU0L2xhdGVzdC9tZXRhLWRhdGEvaW5zdGFuY2UtaWQpCkFaPSQoY3VybCAtcyAtSCAiWC1hd3MtZWMyLW1ldGFkYXRhLXRva2VuOiAkVE9LRU4iIGh0dHA6Ly8xNjkuMjU0LjE2OS4yNTQvbGF0ZXN0L21ldGEtZGF0YS9wbGFjZW1lbnQvYXZhaWxhYmlsaXR5LXpvbmUpCklQPSQoY3VybCAtcyAtSCAiWC1hd3MtZWMyLW1ldGFkYXRhLXRva2VuOiAkVE9LRU4iIGh0dHA6Ly8xNjkuMjU0LjE2OS4yNTQvbGF0ZXN0L21ldGEtZGF0YS9sb2NhbC1pcHY0KQoKY2F0ID4gL3Vzci9zaGFyZS9uZ2lueC9odG1sL2luZGV4Lmh0bWwgPDxFT0YKPCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImZyIj48aGVhZD48bWV0YSBjaGFyc2V0PSJ1dGYtOCI+PHRpdGxlPlRlcnJhZm9ybSBDbG91ZCBQcm9qZWN0PC90aXRsZT4KPHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6QXJpYWwsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiMwZjE3MmE7Y29sb3I6I2UyZThmMDt0ZXh0LWFsaWduOmNlbnRlcjtwYWRkaW5nLXRvcDo2MHB4fQouY2FyZHtkaXNwbGF5OmlubGluZS1ibG9jaztiYWNrZ3JvdW5kOiMxZTI5M2I7cGFkZGluZzozMHB4IDUwcHg7Ym9yZGVyLXJhZGl1czoxMnB4fWgxe2NvbG9yOiMzOGJkZjh9dGR7cGFkZGluZzo2cHggMTRweDt0ZXh0LWFsaWduOmxlZnR9PC9zdHlsZT4KPC9oZWFkPjxib2R5PjxkaXYgY2xhc3M9ImNhcmQiPgo8aDE+VGVycmFmb3JtIENsb3VkIFByb2plY3Q8L2gxPgo8cD5Qcm9qZXQgY2xvdWQ1ICZtZGFzaDsgZW52aXJvbm5lbWVudCA8Yj5kZXY8L2I+PC9wPgo8dGFibGU+Cjx0cj48dGQ+SG9zdDwvdGQ+PHRkPjxiPiQoaG9zdG5hbWUpPC9iPjwvdGQ+PC90cj4KPHRyPjx0ZD5JbnN0YW5jZSBJRDwvdGQ+PHRkPjxiPiRJSUQ8L2I+PC90ZD48L3RyPgo8dHI+PHRkPlpvbmU8L3RkPjx0ZD48Yj4kQVo8L2I+PC90ZD48L3RyPgo8dHI+PHRkPklQIHByaXbDqWU8L3RkPjx0ZD48Yj4kSVA8L2I+PC90ZD48L3RyPgo8L3RhYmxlPjwvZGl2PjwvYm9keT48L2h0bWw+CkVPRgoKc3lzdGVtY3RsIGVuYWJsZSAtLW5vdyBuZ2lueAo="
+      + vpc_security_group_ids = (known after apply)
+
+      + block_device_mappings {
+          + device_name = "/dev/xvda"
+
+          + ebs {
+              + delete_on_termination      = "true"
+              + encrypted                  = "true"
+              + iops                       = (known after apply)
+              + throughput                 = (known after apply)
+              + volume_initialization_rate = (known after apply)
+              + volume_size                = 8
+              + volume_type                = "gp3"
+            }
+        }
+
+      + iam_instance_profile {
+          + name = "LabInstanceProfile"
+        }
+
+      + metadata_options {
+          + http_endpoint               = "enabled"
+          + http_protocol_ipv6          = (known after apply)
+          + http_put_response_hop_limit = 1
+          + http_tokens                 = "required"
+          + instance_metadata_tags      = (known after apply)
+        }
+
+      + tag_specifications {
+          + resource_type = "instance"
+          + tags          = {
+              + "Name" = "cloud5-dev-app"
+            }
+        }
+      + tag_specifications {
+          + resource_type = "volume"
+          + tags          = {
+              + "Name" = "cloud5-dev-app-vol"
+            }
+        }
+    }
+
+  # module.security.aws_security_group.app will be created
+  + resource "aws_security_group" "app" {
+      + arn                    = (known after apply)
+      + description            = "Instances applicatives - trafic Web depuis ALB uniquement"
+      + egress                 = (known after apply)
+      + id                     = (known after apply)
+      + ingress                = (known after apply)
+      + name                   = "cloud5-dev-sg-app"
+      + name_prefix            = (known after apply)
+      + owner_id               = (known after apply)
+      + revoke_rules_on_delete = false
+      + tags                   = {
+          + "Name" = "cloud5-dev-sg-app"
+        }
+      + tags_all               = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Name"        = "cloud5-dev-sg-app"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + vpc_id                 = "vpc-0df5ae352881585a8"
+    }
+
+  # module.security.aws_vpc_security_group_egress_rule.alb_to_app will be created
+  + resource "aws_vpc_security_group_egress_rule" "alb_to_app" {
+      + arn                          = (known after apply)
+      + description                  = "Vers les instances applicatives"
+      + from_port                    = 80
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = (known after apply)
+      + security_group_id            = "sg-048fc5fd40dc57380"
+      + security_group_rule_id       = (known after apply)
+      + tags_all                     = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + to_port                      = 80
+    }
+
+  # module.security.aws_vpc_security_group_egress_rule.app_http will be created
+  + resource "aws_vpc_security_group_egress_rule" "app_http" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "HTTP sortant (depots de paquets)"
+      + from_port              = 80
+      + id                     = (known after apply)
+      + ip_protocol            = "tcp"
+      + security_group_id      = (known after apply)
+      + security_group_rule_id = (known after apply)
+      + tags_all               = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + to_port                = 80
+    }
+
+  # module.security.aws_vpc_security_group_egress_rule.app_https will be created
+  + resource "aws_vpc_security_group_egress_rule" "app_https" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "HTTPS sortant (paquets, SSM)"
+      + from_port              = 443
+      + id                     = (known after apply)
+      + ip_protocol            = "tcp"
+      + security_group_id      = (known after apply)
+      + security_group_rule_id = (known after apply)
+      + tags_all               = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + to_port                = 443
+    }
+
+  # module.security.aws_vpc_security_group_egress_rule.app_to_db will be created
+  + resource "aws_vpc_security_group_egress_rule" "app_to_db" {
+      + arn                          = (known after apply)
+      + description                  = "Vers la base de donnees"
+      + from_port                    = 3306
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = "sg-0272658e775b50822"
+      + security_group_id            = (known after apply)
+      + security_group_rule_id       = (known after apply)
+      + tags_all                     = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + to_port                      = 3306
+    }
+
+  # module.security.aws_vpc_security_group_ingress_rule.app_from_alb will be created
+  + resource "aws_vpc_security_group_ingress_rule" "app_from_alb" {
+      + arn                          = (known after apply)
+      + description                  = "HTTP depuis le SG ALB"
+      + from_port                    = 80
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = "sg-048fc5fd40dc57380"
+      + security_group_id            = (known after apply)
+      + security_group_rule_id       = (known after apply)
+      + tags_all                     = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + to_port                      = 80
+    }
+
+  # module.security.aws_vpc_security_group_ingress_rule.db_from_app will be created
+  + resource "aws_vpc_security_group_ingress_rule" "db_from_app" {
+      + arn                          = (known after apply)
+      + description                  = "MySQL depuis le SG applicatif"
+      + from_port                    = 3306
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = (known after apply)
+      + security_group_id            = "sg-0272658e775b50822"
+      + security_group_rule_id       = (known after apply)
+      + tags_all                     = {
+          + "Environment" = "dev"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + to_port                      = 3306
+    }
+
+Plan: 10 to add, 0 to change, 0 to destroy.
+
+─────────────────────────────────────────────────────────────────────────────
+
+Saved the plan to: tfplan
+
+To perform exactly these actions, run the following command to apply:
+    terraform apply "tfplan"

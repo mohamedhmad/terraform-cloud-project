@@ -1,0 +1,34 @@
+module.security.aws_security_group.app: Creating...
+module.security.aws_security_group.app: Creation complete after 2s [id=sg-0cf0d9755235c2a09]
+module.security.aws_vpc_security_group_ingress_rule.app_from_alb: Creating...
+module.security.aws_vpc_security_group_egress_rule.app_https: Creating...
+module.security.aws_vpc_security_group_egress_rule.app_http: Creating...
+module.security.aws_vpc_security_group_ingress_rule.db_from_app: Creating...
+module.compute.aws_launch_template.app: Creating...
+module.security.aws_vpc_security_group_egress_rule.alb_to_app: Creating...
+module.security.aws_vpc_security_group_egress_rule.app_to_db: Creating...
+module.security.aws_vpc_security_group_egress_rule.app_http: Creation complete after 0s [id=sgr-0383c0e74fcf5d465]
+module.security.aws_vpc_security_group_ingress_rule.app_from_alb: Creation complete after 0s [id=sgr-0acebba84f248b6a8]
+module.security.aws_vpc_security_group_egress_rule.alb_to_app: Creation complete after 0s [id=sgr-0fb135c9e4f3d8cbf]
+module.security.aws_vpc_security_group_ingress_rule.db_from_app: Creation complete after 0s [id=sgr-026ce98e7a057c36b]
+module.security.aws_vpc_security_group_egress_rule.app_to_db: Creation complete after 0s [id=sgr-00c6dfcc83037936b]
+module.security.aws_vpc_security_group_egress_rule.app_https: Creation complete after 0s [id=sgr-0a7c9fe09118decc3]
+module.compute.aws_launch_template.app: Creation complete after 6s [id=lt-0053cc84dfad03ee9]
+module.compute.aws_autoscaling_group.app: Creating...
+module.compute.aws_autoscaling_group.app: Still creating... [10s elapsed]
+module.compute.aws_autoscaling_group.app: Creation complete after 17s [id=cloud5-dev-asg]
+module.compute.aws_autoscaling_policy.cpu: Creating...
+module.compute.aws_autoscaling_policy.cpu: Creation complete after 1s [id=cloud5-dev-cpu-target]
+
+Apply complete! Resources: 10 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+alb_url = "http://cloud5-dev-alb-654213346.us-east-1.elb.amazonaws.com"
+asg_name = "cloud5-dev-asg"
+bucket_name = "cloud5-dev-assets-862624353682"
+db_endpoint = "cloud5-dev-db.caza7wzroy6h.us-east-1.rds.amazonaws.com"
+db_secret_arn = "arn:aws:secretsmanager:us-east-1:862624353682:secret:rds!db-b87ebe4d-f0a3-4e98-b5f4-3eef06e243af-LPGunn"
+target_group_arn = "arn:aws:elasticloadbalancing:us-east-1:862624353682:targetgroup/cloud5-dev-tg-app/2b68769294f8a102"
+vpc_id = "vpc-0df5ae352881585a8"
+APPLY_EXIT=0

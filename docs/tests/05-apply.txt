@@ -1,0 +1,189 @@
+module.storage.terraform_data.app_bucket[0]: Creating...
+module.storage.terraform_data.app_bucket[0]: Provisioning with 'local-exec'...
+module.storage.terraform_data.app_bucket[0] (local-exec): Executing: ["/bin/sh" "-c" "aws s3api head-bucket --bucket cloud5-dev-assets-862624353682 2>/dev/null || aws s3api create-bucket --bucket cloud5-dev-assets-862624353682 --region us-east-1"]
+module.network.aws_vpc.this: Creating...
+module.database.aws_db_parameter_group.this: Creating...
+module.network.aws_eip.nat["0"]: Creating...
+module.database.aws_db_parameter_group.this: Creation complete after 1s [id=cloud5-dev-mysql8]
+module.storage.terraform_data.app_bucket[0] (local-exec): {
+module.storage.terraform_data.app_bucket[0] (local-exec):     "Location": "/cloud5-dev-assets-862624353682"
+module.storage.terraform_data.app_bucket[0] (local-exec): }
+module.storage.terraform_data.app_bucket[0]: Creation complete after 2s [id=cc054e41-7ff0-bb6d-1455-ee65b52adb65]
+module.security.data.aws_iam_policy_document.s3_logs: Reading...
+module.storage.data.aws_iam_policy_document.tls_only: Reading...
+module.storage.aws_s3_bucket_public_access_block.app: Creating...
+module.storage.aws_s3_bucket_versioning.app: Creating...
+module.storage.aws_s3_bucket_server_side_encryption_configuration.app: Creating...
+module.storage.aws_s3_bucket_ownership_controls.app: Creating...
+module.storage.data.aws_iam_policy_document.tls_only: Read complete after 0s [id=2105036763]
+module.security.data.aws_iam_policy_document.s3_logs: Read complete after 0s [id=2667512711]
+module.network.aws_eip.nat["0"]: Creation complete after 2s [id=eipalloc-091dbdbdf70c7f6ec]
+module.storage.aws_s3_bucket_ownership_controls.app: Creation complete after 0s [id=cloud5-dev-assets-862624353682]
+module.storage.aws_s3_bucket_public_access_block.app: Creation complete after 0s [id=cloud5-dev-assets-862624353682]
+module.storage.aws_s3_bucket_policy.app: Creating...
+module.storage.aws_s3_bucket_server_side_encryption_configuration.app: Creation complete after 0s [id=cloud5-dev-assets-862624353682]
+module.storage.aws_s3_bucket_policy.app: Creation complete after 0s [id=cloud5-dev-assets-862624353682]
+module.storage.aws_s3_bucket_versioning.app: Creation complete after 1s [id=cloud5-dev-assets-862624353682]
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Creating...
+module.network.aws_vpc.this: Still creating... [10s elapsed]
+module.network.aws_vpc.this: Creation complete after 12s [id=vpc-0df5ae352881585a8]
+module.network.aws_route_table.app["1"]: Creating...
+module.network.aws_subnet.db["1"]: Creating...
+module.network.aws_route_table.app["0"]: Creating...
+module.network.aws_route_table.public: Creating...
+module.network.aws_internet_gateway.this: Creating...
+module.network.aws_subnet.db["0"]: Creating...
+module.network.aws_subnet.public["0"]: Creating...
+module.network.aws_subnet.public["1"]: Creating...
+module.network.aws_route_table.db: Creating...
+module.network.aws_internet_gateway.this: Creation complete after 1s [id=igw-004c61ceb873c6735]
+module.network.aws_subnet.app["1"]: Creating...
+module.network.aws_route_table.app["0"]: Creation complete after 1s [id=rtb-094c4c741d346651c]
+module.network.aws_subnet.app["0"]: Creating...
+module.network.aws_route_table.public: Creation complete after 1s [id=rtb-0e085f06456dea872]
+module.load_balancer.aws_lb_target_group.app: Creating...
+module.network.aws_route_table.db: Creation complete after 1s [id=rtb-02f467f31470c9deb]
+module.security.aws_security_group.app: Creating...
+module.network.aws_route_table.app["1"]: Creation complete after 1s [id=rtb-0586b18023b31bf79]
+module.security.aws_security_group.db: Creating...
+module.network.aws_subnet.db["1"]: Creation complete after 1s [id=subnet-06aaabef08ec67f47]
+module.network.aws_subnet.public["0"]: Creation complete after 1s [id=subnet-0c4fb1afe356500ad]
+module.network.aws_route.public_internet: Creating...
+module.security.aws_security_group.alb: Creating...
+module.network.aws_subnet.public["1"]: Creation complete after 1s [id=subnet-09928d3a2de78a2d6]
+module.network.aws_vpc_endpoint.s3: Creating...
+module.network.aws_subnet.db["0"]: Creation complete after 1s [id=subnet-096e9b0f25df77607]
+module.network.aws_nat_gateway.this["0"]: Creating...
+module.network.aws_route_table_association.public["0"]: Creating...
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Still creating... [10s elapsed]
+module.network.aws_route_table_association.public["0"]: Creation complete after 1s [id=rtbassoc-001dc6e1e067f4e6b]
+module.network.aws_route_table_association.public["1"]: Creating...
+module.network.aws_subnet.app["0"]: Creation complete after 1s [id=subnet-043046f572edc38cc]
+module.network.aws_route_table_association.db["1"]: Creating...
+module.network.aws_route.public_internet: Creation complete after 1s [id=r-rtb-0e085f06456dea8721080289494]
+module.network.aws_route_table_association.db["0"]: Creating...
+module.network.aws_subnet.app["1"]: Creation complete after 1s [id=subnet-0a3dd823d01bc0de0]
+module.network.aws_route_table_association.app["1"]: Creating...
+module.load_balancer.aws_lb_target_group.app: Creation complete after 1s [id=arn:aws:elasticloadbalancing:us-east-1:862624353682:targetgroup/cloud5-dev-tg-app/2b68769294f8a102]
+module.network.aws_route_table_association.app["0"]: Creating...
+module.network.aws_route_table_association.public["1"]: Creation complete after 0s [id=rtbassoc-0d0c4fa4810e924b4]
+module.database.aws_db_subnet_group.this: Creating...
+module.network.aws_route_table_association.db["0"]: Creation complete after 0s [id=rtbassoc-0a66593d40339635e]
+module.network.aws_route_table_association.db["1"]: Creation complete after 0s [id=rtbassoc-0f0aa39dc373ae30c]
+module.network.aws_route_table_association.app["1"]: Creation complete after 0s [id=rtbassoc-0e554ffebd4bbc820]
+module.network.aws_route_table_association.app["0"]: Creation complete after 1s [id=rtbassoc-037d5ba51e00ad574]
+module.security.aws_security_group.db: Creation complete after 2s [id=sg-0272658e775b50822]
+module.security.aws_security_group.alb: Creation complete after 2s [id=sg-048fc5fd40dc57380]
+module.load_balancer.aws_lb.this: Creating...
+module.security.aws_vpc_security_group_ingress_rule.alb_https["0.0.0.0/0"]: Creating...
+module.security.aws_vpc_security_group_ingress_rule.alb_http["0.0.0.0/0"]: Creating...
+module.database.aws_db_subnet_group.this: Creation complete after 1s [id=cloud5-dev-db-subnets]
+module.database.aws_db_instance.this: Creating...
+module.security.aws_vpc_security_group_ingress_rule.alb_https["0.0.0.0/0"]: Creation complete after 0s [id=sgr-0306b77f28a54a98a]
+module.security.aws_vpc_security_group_ingress_rule.alb_http["0.0.0.0/0"]: Creation complete after 0s [id=sgr-0c2e594219e24d0f0]
+module.network.aws_vpc_endpoint.s3: Creation complete after 7s [id=vpce-0a0593ee7f5f03011]
+module.network.aws_nat_gateway.this["0"]: Still creating... [10s elapsed]
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Still creating... [20s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [10s elapsed]
+module.database.aws_db_instance.this: Still creating... [10s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [20s elapsed]
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Still creating... [30s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [20s elapsed]
+module.database.aws_db_instance.this: Still creating... [20s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [30s elapsed]
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Still creating... [40s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [30s elapsed]
+module.database.aws_db_instance.this: Still creating... [30s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [40s elapsed]
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Still creating... [50s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [40s elapsed]
+module.database.aws_db_instance.this: Still creating... [40s elapsed]
+module.storage.aws_s3_bucket_lifecycle_configuration.app: Creation complete after 57s [id=cloud5-dev-assets-862624353682]
+module.network.aws_nat_gateway.this["0"]: Still creating... [50s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [50s elapsed]
+module.database.aws_db_instance.this: Still creating... [50s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [1m0s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [1m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [1m0s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [1m10s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [1m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [1m10s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [1m20s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [1m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [1m20s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [1m30s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [1m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [1m30s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [1m40s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [1m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [1m40s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [1m50s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [1m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [1m50s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [2m0s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [2m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [2m0s elapsed]
+module.network.aws_nat_gateway.this["0"]: Still creating... [2m10s elapsed]
+module.load_balancer.aws_lb.this: Still creating... [2m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [2m10s elapsed]
+module.load_balancer.aws_lb.this: Creation complete after 2m13s [id=arn:aws:elasticloadbalancing:us-east-1:862624353682:loadbalancer/app/cloud5-dev-alb/31004d4f769f67be]
+module.network.aws_nat_gateway.this["0"]: Creation complete after 2m15s [id=nat-054fde4776931662f]
+module.network.aws_route.app_nat["0"]: Creating...
+module.network.aws_route.app_nat["1"]: Creating...
+module.load_balancer.aws_lb_listener.http: Creating...
+module.load_balancer.aws_lb_listener.http: Creation complete after 1s [id=arn:aws:elasticloadbalancing:us-east-1:862624353682:listener/app/cloud5-dev-alb/31004d4f769f67be/bdc7a24405a816f3]
+module.network.aws_route.app_nat["0"]: Creation complete after 1s [id=r-rtb-094c4c741d346651c1080289494]
+module.network.aws_route.app_nat["1"]: Creation complete after 1s [id=r-rtb-0586b18023b31bf791080289494]
+module.compute.data.aws_ssm_parameter.al2023: Reading...
+module.compute.data.aws_ssm_parameter.al2023: Read complete after 0s [id=/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64]
+module.database.aws_db_instance.this: Still creating... [2m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [2m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [2m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [2m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [3m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [3m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [3m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [3m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [3m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [3m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [4m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [4m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [4m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [4m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [4m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [4m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [5m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [5m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [5m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [5m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [5m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [5m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [6m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [6m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [6m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [6m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [6m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [6m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [7m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [7m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [7m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [7m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [7m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [7m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [8m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [8m10s elapsed]
+module.database.aws_db_instance.this: Still creating... [8m20s elapsed]
+module.database.aws_db_instance.this: Still creating... [8m30s elapsed]
+module.database.aws_db_instance.this: Still creating... [8m40s elapsed]
+module.database.aws_db_instance.this: Still creating... [8m50s elapsed]
+module.database.aws_db_instance.this: Still creating... [9m0s elapsed]
+module.database.aws_db_instance.this: Still creating... [9m10s elapsed]
+module.database.aws_db_instance.this: Creation complete after 9m15s [id=db-WV3B572QMAMPSQZD23NWVL7ZLE]
+
+Error: creating Security Group (cloud5-dev-sg-app): operation error EC2: CreateSecurityGroup, https response error StatusCode: 400, RequestID: 135ea377-6896-4f09-a3bd-dd4594870424, api error InvalidParameterValue: Invalid security group description. Valid descriptions are strings less than 256 characters from the following set:  a-zA-Z0-9. _-:/()#,@[]+=&;{}!$*
+
+  with module.security.aws_security_group.app,
+  on ../../modules/security/main.tf line 43, in resource "aws_security_group" "app":
+  43: resource "aws_security_group" "app" {
+
+APPLY_EXIT=1

@@ -1,0 +1,26 @@
+#!/bin/bash
+# Application de démonstration : nginx affichant l'identité de l'instance
+dnf install -y nginx
+
+TOKEN=$(curl -s -X PUT "http://169.254.169.254/latest/api/token" -H "X-aws-ec2-metadata-token-ttl-seconds: 300")
+IID=$(curl -s -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/instance-id)
+AZ=$(curl -s -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/placement/availability-zone)
+IP=$(curl -s -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/local-ipv4)
+
+cat > /usr/share/nginx/html/index.html <<EOF
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Terraform Cloud Project</title>
+<style>body{font-family:Arial,sans-serif;background:#0f172a;color:#e2e8f0;text-align:center;padding-top:60px}
+.card{display:inline-block;background:#1e293b;padding:30px 50px;border-radius:12px}h1{color:#38bdf8}td{padding:6px 14px;text-align:left}</style>
+</head><body><div class="card">
+<h1>Terraform Cloud Project</h1>
+<p>Projet ${project} &mdash; environnement <b>${environment}</b></p>
+<table>
+<tr><td>Host</td><td><b>$(hostname)</b></td></tr>
+<tr><td>Instance ID</td><td><b>$IID</b></td></tr>
+<tr><td>Zone</td><td><b>$AZ</b></td></tr>
+<tr><td>IP privée</td><td><b>$IP</b></td></tr>
+</table></div></body></html>
+EOF
+
+systemctl enable --now nginx

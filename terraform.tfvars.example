@@ -1,0 +1,15 @@
+# Copier en terraform.tfvars et adapter. NE JAMAIS y mettre de secret :
+# - pas de clé AWS (authentification via aws sso login / profil / OIDC)
+# - pas de mot de passe RDS (géré par Secrets Manager)
+aws_region        = "us-east-1"
+project_name      = "cloud5"
+environment       = "dev"
+owner             = "votre-nom"
+vpc_cidr          = "10.20.0.0/16"
+instance_type     = "t3.micro"
+min_size          = 2
+max_size          = 4
+desired_capacity  = 2
+db_instance_class = "db.t3.micro"
+db_multi_az       = false
+# certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/xxxx"  # optionnel, active HTTPS

@@ -1,0 +1,25 @@
+$ 20 requetes sur http://cloud5-dev-alb-654213346.us-east-1.elb.amazonaws.com
+ 1  HTTP200 i-03a48a65910aa2a76 us-east-1a
+ 2  HTTP200 i-03a48a65910aa2a76 us-east-1a
+ 3  HTTP200 i-03a48a65910aa2a76 us-east-1a
+ 4  HTTP200 i-044ce4077135384d2 us-east-1b
+ 5  HTTP200 i-044ce4077135384d2 us-east-1b
+ 6  HTTP200 i-03a48a65910aa2a76 us-east-1a
+ 7  HTTP200 i-044ce4077135384d2 us-east-1b
+ 8  HTTP200 i-044ce4077135384d2 us-east-1b
+ 9  HTTP200 i-03a48a65910aa2a76 us-east-1a
+10  HTTP200 i-03a48a65910aa2a76 us-east-1a
+11  HTTP200 i-03a48a65910aa2a76 us-east-1a
+12  HTTP200 i-044ce4077135384d2 us-east-1b
+13  HTTP200 i-044ce4077135384d2 us-east-1b
+14  HTTP200 i-03a48a65910aa2a76 us-east-1a
+15  HTTP200 i-03a48a65910aa2a76 us-east-1a
+16  HTTP200 i-044ce4077135384d2 us-east-1b
+17  HTTP200 i-044ce4077135384d2 us-east-1b
+18  HTTP200 i-044ce4077135384d2 us-east-1b
+19  HTTP200 i-044ce4077135384d2 us-east-1b
+20  HTTP200 i-03a48a65910aa2a76 us-east-1a
+
+Instances distinctes :
+     10 i-03a48a65910aa2a76 us-east-1a
+     10 i-044ce4077135384d2 us-east-1b

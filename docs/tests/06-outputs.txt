@@ -1,0 +1,7 @@
+alb_url = "http://cloud5-dev-alb-654213346.us-east-1.elb.amazonaws.com"
+asg_name = "cloud5-dev-asg"
+bucket_name = "cloud5-dev-assets-862624353682"
+db_endpoint = "cloud5-dev-db.caza7wzroy6h.us-east-1.rds.amazonaws.com"
+db_secret_arn = "arn:aws:secretsmanager:us-east-1:862624353682:secret:rds!db-b87ebe4d-f0a3-4e98-b5f4-3eef06e243af-LPGunn"
+target_group_arn = "arn:aws:elasticloadbalancing:us-east-1:862624353682:targetgroup/cloud5-dev-tg-app/2b68769294f8a102"
+vpc_id = "vpc-0df5ae352881585a8"

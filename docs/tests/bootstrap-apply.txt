@@ -1,0 +1,258 @@
+data.aws_caller_identity.current: Reading...
+data.aws_iam_policy_document.gha_assume: Reading...
+data.aws_iam_policy_document.gha_assume: Read complete after 0s [id=1229447293]
+data.aws_caller_identity.current: Read complete after 0s [id=862624353682]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+ <= read (data resources)
+
+Terraform will perform the following actions:
+
+  # data.aws_iam_policy_document.gha will be read during apply
+  # (config refers to values not yet known)
+ <= data "aws_iam_policy_document" "gha" {
+      + id            = (known after apply)
+      + json          = (known after apply)
+      + minified_json = (known after apply)
+
+      + statement {
+          + actions   = [
+              + "s3:DeleteObject",
+              + "s3:GetObject",
+              + "s3:ListBucket",
+              + "s3:PutObject",
+            ]
+          + resources = [
+              + (known after apply),
+              + (known after apply),
+            ]
+          + sid       = "StateBucket"
+        }
+      + statement {
+          + actions   = [
+              + "autoscaling:*",
+              + "cloudwatch:DeleteAlarms",
+              + "cloudwatch:DescribeAlarms",
+              + "cloudwatch:PutMetricAlarm",
+              + "ec2:*",
+              + "elasticloadbalancing:*",
+              + "kms:DescribeKey",
+              + "rds:*",
+              + "secretsmanager:CreateSecret",
+              + "secretsmanager:DeleteSecret",
+              + "secretsmanager:DescribeSecret",
+              + "secretsmanager:PutSecretValue",
+              + "secretsmanager:RotateSecret",
+              + "secretsmanager:TagResource",
+              + "ssm:GetParameter",
+              + "ssm:GetParameters",
+              + "sts:GetCallerIdentity",
+            ]
+          + resources = [
+              + "*",
+            ]
+          + sid       = "ManagedServices"
+
+          + condition {
+              + test     = "StringEquals"
+              + values   = [
+                  + "us-east-1",
+                ]
+              + variable = "aws:RequestedRegion"
+            }
+        }
+      + statement {
+          + actions   = [
+              + "s3:*",
+            ]
+          + resources = [
+              + "arn:aws:s3:::cloud5-*-assets-*",
+              + "arn:aws:s3:::cloud5-*-assets-*/*",
+            ]
+          + sid       = "ProjectBuckets"
+        }
+      + statement {
+          + actions   = [
+              + "s3:GetBucketLocation",
+              + "s3:ListAllMyBuckets",
+            ]
+          + resources = [
+              + "*",
+            ]
+          + sid       = "ListAllBuckets"
+        }
+      + statement {
+          + actions   = [
+              + "iam:AddRoleToInstanceProfile",
+              + "iam:AttachRolePolicy",
+              + "iam:CreateInstanceProfile",
+              + "iam:CreateRole",
+              + "iam:DeleteInstanceProfile",
+              + "iam:DeleteRole",
+              + "iam:DeleteRolePolicy",
+              + "iam:DetachRolePolicy",
+              + "iam:GetInstanceProfile",
+              + "iam:GetRole",
+              + "iam:GetRolePolicy",
+              + "iam:ListAttachedRolePolicies",
+              + "iam:ListInstanceProfilesForRole",
+              + "iam:ListRolePolicies",
+              + "iam:PassRole",
+              + "iam:PutRolePolicy",
+              + "iam:RemoveRoleFromInstanceProfile",
+              + "iam:TagInstanceProfile",
+              + "iam:TagRole",
+              + "iam:UntagRole",
+              + "iam:UpdateAssumeRolePolicy",
+            ]
+          + resources = [
+              + "arn:aws:iam::862624353682:instance-profile/cloud5-*",
+              + "arn:aws:iam::862624353682:role/cloud5-*",
+            ]
+          + sid       = "ProjectIamOnly"
+        }
+      + statement {
+          + actions   = [
+              + "iam:CreateServiceLinkedRole",
+            ]
+          + resources = [
+              + "*",
+            ]
+          + sid       = "ServiceLinkedRoles"
+        }
+    }
+
+  # data.aws_iam_policy_document.state_tls will be read during apply
+  # (config refers to values not yet known)
+ <= data "aws_iam_policy_document" "state_tls" {
+      + id            = (known after apply)
+      + json          = (known after apply)
+      + minified_json = (known after apply)
+
+      + statement {
+          + actions   = [
+              + "s3:*",
+            ]
+          + effect    = "Deny"
+          + resources = [
+              + (known after apply),
+              + (known after apply),
+            ]
+          + sid       = "DenyInsecureTransport"
+
+          + condition {
+              + test     = "Bool"
+              + values   = [
+                  + "false",
+                ]
+              + variable = "aws:SecureTransport"
+            }
+
+          + principals {
+              + identifiers = [
+                  + "*",
+                ]
+              + type        = "*"
+            }
+        }
+    }
+
+  # aws_s3_bucket.state will be created
+  + resource "aws_s3_bucket" "state" {
+      + acceleration_status         = (known after apply)
+      + acl                         = (known after apply)
+      + arn                         = (known after apply)
+      + bucket                      = "cloud5-tfstate-862624353682"
+      + bucket_domain_name          = (known after apply)
+      + bucket_prefix               = (known after apply)
+      + bucket_regional_domain_name = (known after apply)
+      + force_destroy               = false
+      + hosted_zone_id              = (known after apply)
+      + id                          = (known after apply)
+      + object_lock_enabled         = (known after apply)
+      + policy                      = (known after apply)
+      + region                      = (known after apply)
+      + request_payer               = (known after apply)
+      + tags_all                    = {
+          + "Environment" = "shared"
+          + "ManagedBy"   = "Terraform"
+          + "Owner"       = "mohamed"
+          + "Project"     = "cloud5"
+        }
+      + website_domain              = (known after apply)
+      + website_endpoint            = (known after apply)
+
+      + cors_rule (known after apply)
+
+      + grant (known after apply)
+
+      + lifecycle_rule (known after apply)
+
+      + logging (known after apply)
+
+      + object_lock_configuration (known after apply)
+
+      + replication_configuration (known after apply)
+
+      + server_side_encryption_configuration (known after apply)
+
+      + versioning (known after apply)
+
+      + website (known after apply)
+    }
+
+  # aws_s3_bucket_policy.state will be created
+  + resource "aws_s3_bucket_policy" "state" {
+      + bucket = (known after apply)
+      + id     = (known after apply)
+      + policy = (known after apply)
+    }
+
+  # aws_s3_bucket_public_access_block.state will be created
+  + resource "aws_s3_bucket_public_access_block" "state" {
+      + block_public_acls       = true
+      + block_public_policy     = true
+      + bucket                  = (known after apply)
+      + id                      = (known after apply)
+      + ignore_public_acls      = true
+      + restrict_public_buckets = true
+    }
+
+  # aws_s3_bucket_server_side_encryption_configuration.state will be created
+  + resource "aws_s3_bucket_server_side_encryption_configuration" "state" {
+      + bucket = (known after apply)
+      + id     = (known after apply)
+
+      + rule {
+          + apply_server_side_encryption_by_default {
+              + sse_algorithm     = "AES256"
+                # (1 unchanged attribute hidden)
+            }
+        }
+    }
+
+  # aws_s3_bucket_versioning.state will be created
+  + resource "aws_s3_bucket_versioning" "state" {
+      + bucket = (known after apply)
+      + id     = (known after apply)
+
+      + versioning_configuration {
+          + mfa_delete = (known after apply)
+          + status     = "Enabled"
+        }
+    }
+
+Plan: 5 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + state_bucket            = "cloud5-tfstate-862624353682"
+aws_s3_bucket.state: Creating...
+
+Error: reading S3 Bucket (cloud5-tfstate-862624353682) object lock configuration: operation error S3: GetObjectLockConfiguration, https response error StatusCode: 403, RequestID: QMD4KD790W5P167C, HostID: FGyaq976FgVQD7vx0TZVEOHAO+q153CukwNgl5XlLLit9p8tU5ILDGqubTRfWQKpMCROYlL9C8cpx3RGku+mkv6nZF+EBaUD, api error AccessDenied: User: arn:aws:sts::862624353682:assumed-role/voclabs/user3817094=mohamedhmad28@gmail.com is not authorized to perform: s3:GetBucketObjectLockConfiguration on resource: "arn:aws:s3:::cloud5-tfstate-862624353682" with an explicit deny in a service control policy: arn:aws:organizations::635661957706:policy/o-x0mekvzbgh/service_control_policy/p-wjhgp34f
+
+  with aws_s3_bucket.state,
+  on main.tf line 36, in resource "aws_s3_bucket" "state":
+  36: resource "aws_s3_bucket" "state" {
+
